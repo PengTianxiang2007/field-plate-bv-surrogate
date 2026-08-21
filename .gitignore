@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# 日志与临时文件
+*.log
+logs/
+
+# 环境 / 工具
+.venv/
+venv/
+.claude/
+lost+found/

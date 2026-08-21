@@ -1,0 +1,16 @@
+{
+  "n_layers": 4,
+  "hidden_units": 128,
+  "activation": "gelu",
+  "optimizer": "nadam",
+  "lr": 0.001,
+  "weight_decay": 0.0,
+  "batch_size": 64,
+  "dropout": 0.0,
+  "scheduler": "none",
+  "epochs": 200,
+  "patience": 40,
+  "seed": 42,
+  "log_n": false,
+  "input_norm": "std"
+}

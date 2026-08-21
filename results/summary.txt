@@ -1,0 +1,8 @@
+冠军 DNN: 4层 × 128神经元, 激活 gelu, 优化器 nadam(lr=0.001), batch=64
+冠军测试集: RMSE=2.2862V, MAE=0.9411V, R²=0.9968
+冠军最优 epoch=240
+
+=== 5 折交叉验证 (RMSE, V) ===
+  Top1 (4L x 128 gelu/nadam): CV RMSE = 1.929 ± 0.195 V
+  Top2 (4L x 128 gelu/adam): CV RMSE = 1.956 ± 0.292 V
+  Top3 (4L x 128 gelu/adamw): CV RMSE = 1.956 ± 0.292 V

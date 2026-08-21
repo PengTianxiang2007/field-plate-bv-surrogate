@@ -1,0 +1,7 @@
+# 核心依赖
+# 说明: PyTorch 需根据机器是否有 NVIDIA GPU 选择对应版本
+#   - 有 GPU: pip install torch  (会自动装 CUDA 版)
+#   - 无 GPU: pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.0
+numpy>=1.24
+matplotlib>=3.7
